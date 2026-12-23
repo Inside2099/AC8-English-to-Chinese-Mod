@@ -24,6 +24,8 @@
 - 推荐在 GitHub 仓库的 **Releases** 页面下载发布包。
 - 也可直接下载仓库中的 `dist/AC8-English-to-Chinese-Mod_P.pak`。
 
+> 如果觉得本项目对你有帮助，欢迎点一个免费的 Star 支持一下。
+
 ## 安装
 
 需要准备：
