@@ -30,8 +30,8 @@
 
 需要准备：
 
-- PC 版《ACE COMBAT 8》（版本 1.1.2.0）。
-- UE4SS 与 AC8 Mod Loader 1.3.1（本 Mod 不包含 Loader、DLL 或游戏本体文件，需自行准备）。
+- PC 版《ACE COMBAT 8》。
+- UE4SS 与 AC8 Mod Loader（本 Mod 不包含 Loader、DLL 或游戏本体文件，需自行准备）。
 - 本 Mod 仅限离线单人模式使用。
 
 步骤：
