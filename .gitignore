@@ -1,0 +1,14 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+
+# Build or local-only artifacts
+install-backups/
+review/
+game-loader-state/
+candidate/format-safe-working-copy.json
+candidate/display-fix-working-copy.json
+__pycache__/
